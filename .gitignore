@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.npm-cache/
+.cargo/
+.rustup/
+src-tauri/target/
+rustup-init.exe
+*.log
+*.sqlite3
+*.db
+.pulse/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

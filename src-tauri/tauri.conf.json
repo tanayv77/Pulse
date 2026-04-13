@@ -1,0 +1,46 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Pulse",
+  "version": "0.1.0",
+  "identifier": "com.pulse.desktop",
+  "build": {
+    "beforeDevCommand": "cmd /c npm run dev",
+    "beforeBuildCommand": "cmd /c npm run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Pulse",
+        "width": 260,
+        "height": 72,
+        "minWidth": 260,
+        "maxWidth": 260,
+        "minHeight": 72,
+        "maxHeight": 360,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "fullscreen": false,
+        "visible": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "shadow": false,
+        "focus": false,
+        "theme": "Dark"
+      }
+    ],
+    "security": {
+      "capabilities": ["main-capability"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "icon": ["icons/icon.ico"],
+    "targets": "all"
+  }
+}
